@@ -1,0 +1,6 @@
+- `INST_ID`: ID(directory name) of the instance
+- `INST_NAME`: Name of the instance
+- `INST_DIR`: Absolute path of the instance directory
+- `INST_MC_DIR`: Absolute path of the game directory as known as `.minecraft`
+- `INST_JAVA`: Absolute path of Java that running the instance
+- `INST_JAVA_ARGS`: Custom JVM arguments from user
