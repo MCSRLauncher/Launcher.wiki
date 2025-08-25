@@ -1,0 +1,4 @@
+- `--launch [instance1] [instance2] ...`: It will launch the instance(s) matching the given instance name(not display name). If a specified instance does not exist, nothing will happen.
+- `-l [instance1] [instance2] ...`: Same as `--launch`
+- `--account [nickname]`: It will switch the active account to matching the given nickname. If a specified account does not exist, nothing will happen.
+- `-a [nickname]`: Same as `--account`
